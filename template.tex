@@ -1,0 +1,12 @@
+\documentclass[$mainfont$]{$documentclass$}
+$header-includes$
+$if(author)$\author{$author$}$endif$
+$if(surname)$\surname{$surname$}$endif$
+$if(address)$\address{$for(address)$$address$\\$endfor$ $if(email)$$email$$endif$}$endif$
+$if(title)$\title{$title$}$endif$
+$if(runningtitle)$\runningtitle{$runningtitle$}$endif$
+$if(wordcount)$\wordcount{$wordcount$}$endif$
+
+\begin{document}
+$body$
+\end{document}
